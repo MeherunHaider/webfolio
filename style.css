@@ -1,0 +1,279 @@
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: Arial, sans-serif;
+
+}
+
+body {
+
+  background: #fff;
+
+  color: #000;
+
+}
+
+nav ul {
+
+  list-style: none;
+
+  display: flex;
+
+  justify-content: center;
+
+  padding: 20px 0;
+
+  background: #fff;
+
+}
+
+nav ul li {
+
+  margin: 0 15px;
+
+}
+
+nav ul li a {
+
+  text-decoration: none;
+
+  color: #000;
+
+  font-weight: bold;
+
+}
+
+.profile {
+
+  text-align: center;
+
+  padding: 30px 20px;
+
+}
+body{
+  background color:balck;
+
+.profile-pic {
+
+  width: 150px;
+
+  height: 150px;
+
+  border-radius: 50%;
+
+  border: 3px solid #000;
+
+}
+
+.profile h1 {
+
+  margin-top: 15px;
+
+  font-size: 24px;
+
+  color: white;
+
+}
+
+.profile h2 {
+
+  font-size: 20px;
+
+  font-weight: 400;
+
+}
+
+.highlight {
+
+  color: #2600ff;
+
+  font-weight: bold;
+
+}
+
+.about {
+
+  padding: 40px 20px;
+
+  text-align: center;
+
+}
+
+.about h2 {
+
+  font-size: 24px;
+
+  margin-bottom: 20px;
+
+}
+
+.about-box {
+
+  background-color: #fefee2;
+
+  border: 2px solid #000;
+
+  border-radius: 10px;
+
+  padding: 20px;
+
+  max-width: 800px;
+
+  margin: 0 auto;
+
+  text-align: justify;
+  
+  font-family:montsrrat
+
+}
+
+.skills {
+
+  text-align: center;
+
+  padding: 40px 20px;
+
+}
+
+.skills h2 {
+
+  font-size: 24px;
+
+  margin-bottom: 20px;
+
+}
+
+.skills-icons {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 60px;
+
+  flex-wrap: wrap;
+
+}
+
+.skills-icons div {
+
+  text-align: center;
+
+}
+
+.skills-icons img {
+
+  width: 80px;
+
+  height: auto;
+
+}
+
+.skills-icons p {
+
+  margin-top: 10px;
+
+  font-weight: bold;
+
+}
+
+.contact {
+
+  padding: 40px 20px;
+
+  text-align: center;
+
+}
+
+.contact h2 {
+
+  font-size: 24px;
+
+  margin-bottom: 20px;
+
+}
+
+form {
+
+  max-width: 500px;
+
+  margin: 0 auto;
+
+}
+
+form input,
+
+form textarea {
+
+  width: 100%;
+
+  padding: 12px;
+
+  margin-bottom: 15px;
+
+  border: 1px solid #ccc;
+
+  font-size: 16px;
+
+  border-radius: 4px;
+
+}
+
+form button {
+
+  background: #2600ff;
+
+  color: #fff;
+
+  border: none;
+
+  padding: 10px 20px;
+
+  font-size: 16px;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+}
+
+footer {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  padding: 20px;
+
+  background: #fff;
+
+  border-top: 1px solid #ccc;
+
+  align-items: center;
+
+}
+
+footer .social-icons a img {
+
+  width: 30px;
+
+  margin-left: 10px;
+  }
+ . black{
+   background :black;
+  }
+  
